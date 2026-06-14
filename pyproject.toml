@@ -1,0 +1,23 @@
+[project]
+name = "spine-anim-mcp"
+version = "0.1.0"
+description = "MCP server that turns layered PSD characters into Spine 4.2 rigs and generates deterministic, parametric 2D/2.5D animations (idle, walk, run, jump, attack, hit) ready for the Spine editor and Unity."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = [
+    "mcp>=1.2.0",
+    "pydantic>=2.0",
+    "Pillow>=10.0",
+    "psd-tools>=1.9 ; python_version >= '3.11'",
+]
+
+[project.scripts]
+spine-anim-mcp = "spine_anim_mcp.server:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/spine_anim_mcp"]

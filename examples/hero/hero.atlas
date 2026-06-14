@@ -1,0 +1,38 @@
+hero.png
+size:2048,256
+filter:Linear,Linear
+pma:false
+leg_lower_right
+  bounds:2,2,60,180
+leg_lower_left
+  bounds:64,2,60,180
+leg_upper_right
+  bounds:126,2,70,175
+leg_upper_left
+  bounds:198,2,70,175
+torso
+  bounds:270,2,110,165
+arm_lower_right
+  bounds:382,2,50,150
+arm_lower_left
+  bounds:434,2,50,150
+head
+  bounds:486,2,90,145
+arm_upper_right
+  bounds:578,2,55,140
+arm_upper_left
+  bounds:635,2,55,140
+chest
+  bounds:692,2,120,120
+hip
+  bounds:814,2,100,85
+neck
+  bounds:916,2,40,55
+hand_right
+  bounds:958,2,45,50
+hand_left
+  bounds:1005,2,45,50
+foot_right
+  bounds:1052,2,80,40
+foot_left
+  bounds:1134,2,80,40

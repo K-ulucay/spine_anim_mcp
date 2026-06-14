@@ -1,0 +1,38 @@
+adventurer.png
+size:2048,256
+filter:Linear,Linear
+pma:false
+leg_lower_right
+  bounds:2,2,56,192
+leg_lower_left
+  bounds:60,2,58,192
+leg_upper_right
+  bounds:120,2,64,182
+leg_upper_left
+  bounds:186,2,66,182
+torso
+  bounds:254,2,116,180
+arm_lower_right
+  bounds:372,2,50,162
+arm_lower_left
+  bounds:424,2,52,162
+arm_upper_right
+  bounds:478,2,56,160
+arm_upper_left
+  bounds:536,2,58,160
+head
+  bounds:596,2,104,152
+chest
+  bounds:702,2,132,140
+hip
+  bounds:836,2,108,96
+foot_right
+  bounds:946,2,78,70
+foot_left
+  bounds:1026,2,82,70
+neck
+  bounds:1110,2,40,62
+hand_right
+  bounds:1152,2,46,52
+hand_left
+  bounds:1200,2,48,52

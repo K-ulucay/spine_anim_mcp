@@ -112,7 +112,7 @@ and an 18-bone character both animate; roles the rig lacks are silently skipped.
 ## Install
 
 ```bash
-git clone https://github.com/<you>/spine-anim-mcp.git
+git clone https://github.com/K-ulucay/spine_anim_mcp.git
 cd spine-anim-mcp
 pip install -e .          # pulls mcp, pydantic, Pillow, psd-tools
 ```
